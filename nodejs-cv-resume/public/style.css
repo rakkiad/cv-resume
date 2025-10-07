@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: "kanit", sans-serif;
+    margin: 40px;
+    background-color: #f0f0f0;
+    color: #111827;
+    line-height: 1.6;
+}
+
+.header {
+    display: flex;
+    padding: 40px;
+    gap: 200px;
+    background-color: #ffffff;
+    color: #1b1a1a;
+    flex-wrap: wrap;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.header-bg {
+    width: 250px;
+    height: auto;
+}
+
+.header-life {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 700px;
+}
+
+.header-life h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.header-life p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+
+.header h1 {
+    position: relative;
+    z-index: 1;
+    font-size: 60px;
+    color: #090909;
+    margin-bottom: 5px;
+}
+
+.ul-headder {
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+    color: #0f0f0f;
+    margin-bottom: 5px;
+}
+
+h2 {
+    border-bottom: 2px solid #0ea5a4;
+    padding-bottom: 5px;
+    color: #374151;
+}
+
+ul {
+    margin-left: 20px;
+    padding: 0;
+}
+
+.content {
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 15px;
+}
